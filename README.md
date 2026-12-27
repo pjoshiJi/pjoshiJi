@@ -1,26 +1,16 @@
 <p align="center"><img src="./banner.png" alt="Prafull Joshi" width="100%" /></p>
 
-Founder of [PerpMeter](https://perpmeter.com). Building real-time crypto derivatives positioning analytics, on-chain intelligence tools, and quantitative data systems.
+Independent builder working across on-chain intelligence, derivatives market analytics, and high-signal data systems.  
+Focused on turning noisy raw feeds—chain state, order flow, documents, and logs—into sharp, verifiable software.
 
-### Featured Projects
+### What I Work On
 
-| Project | Description |
-| :--- | :--- |
-| **[PerpMeter](https://perpmeter.com)** | Free live perpetuals positioning & herd-intelligence meter tracking trader flow across Hyperliquid and major perp venues. |
-| **[Privacy Wrapped](https://privacywrapped.com)** | Interactive on-chain Hyperliquid wallet privacy analyzer with exposure scoring and collectible privacy archetypes. |
+- **On-Chain Intelligence** — wallet graph analytics, protocol telemetry, and verifiable smart-contract tooling
+- **Trading & Perps Research** — derivatives positioning models, liquidation dynamics, and quantitative market signals
+- **Data Systems & Tooling** — multi-format ingestion pipelines, semantic search, static analysis, and interactive interfaces
 
-### What I Build
+### Core Stack
 
-- Live derivatives and market positioning feeds
-- On-chain wallet analytics and privacy tooling
-- Full-stack data products and developer APIs
-
-### Stack
-
-**Languages:** TypeScript · Python  
-**Web & backend:** Next.js · Node.js · Cloudflare Workers · PostgreSQL  
-**Infrastructure:** Linux · Docker
-
-### Links
-
-[perpmeter.com](https://perpmeter.com) · [privacywrapped.com](https://privacywrapped.com) · [X (@perpmeterapp)](https://x.com/perpmeterapp)
+**Languages:** TypeScript · Python · C · Solidity  
+**Frameworks & Runtime:** Next.js · Node.js  
+**Data & Infrastructure:** PostgreSQL · Cloudflare Workers · Linux & Docker
