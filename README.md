@@ -1,16 +1,26 @@
-## Hi there 👋
+<p align="center"><img src="./banner.png" alt="Prafull Joshi" width="100%" /></p>
 
-<!--
-**pjoshiJi/pjoshiJi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of [PerpMeter](https://perpmeter.com). Building real-time crypto derivatives positioning analytics, on-chain intelligence tools, and quantitative data systems.
 
-Here are some ideas to get you started:
+### Featured Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | Description |
+| :--- | :--- |
+| **[PerpMeter](https://perpmeter.com)** | Free live perpetuals positioning & herd-intelligence meter tracking trader flow across Hyperliquid and major perp venues. |
+| **[Privacy Wrapped](https://privacywrapped.com)** | Interactive on-chain Hyperliquid wallet privacy analyzer with exposure scoring and collectible privacy archetypes. |
+
+### What I Build
+
+- Live derivatives and market positioning feeds
+- On-chain wallet analytics and privacy tooling
+- Full-stack data products and developer APIs
+
+### Stack
+
+**Languages:** TypeScript · Python  
+**Web & backend:** Next.js · Node.js · Cloudflare Workers · PostgreSQL  
+**Infrastructure:** Linux · Docker
+
+### Links
+
+[perpmeter.com](https://perpmeter.com) · [privacywrapped.com](https://privacywrapped.com) · [X (@perpmeterapp)](https://x.com/perpmeterapp)
